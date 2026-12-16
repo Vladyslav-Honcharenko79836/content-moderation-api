@@ -1,0 +1,16 @@
+numpy
+pandas
+scikit-learn>=1.4
+matplotlib
+seaborn
+joblib
+jupyter
+pytest
+# later:
+# optuna
+# torch
+# transformers
+# open_clip_torch
+# easyocr
+# fastapi
+# uvicorn
