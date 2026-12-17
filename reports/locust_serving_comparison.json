@@ -1,0 +1,21 @@
+{
+  "tool": "Locust 2.48.0",
+  "profile": "Two virtual users, loopback HTTP, one Uvicorn worker, fixed short text without explanations",
+  "run_seconds": 10,
+  "results": {
+    "baseline": {
+      "successful_requests": 293,
+      "failures": 0,
+      "requests_per_second": 32.16187085078128,
+      "p50_ms": 50.0,
+      "p95_ms": 69.0
+    },
+    "candidate": {
+      "successful_requests": 725,
+      "failures": 0,
+      "requests_per_second": 78.16548356113164,
+      "p50_ms": 14.0,
+      "p95_ms": 23.0
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "input_sha256": "5ab98d7d0a619cf84a8af1a2f0c03e7da5e1d5aa9d30d6e9e343461c047488d9",
+  "generator": "Qwen/Qwen2.5-1.5B-Instruct-GGUF@91cad51170dc346986eccefdc2dd33a9da36ead9, Q4_K_M, llama.cpp b7088",
+  "requested": 50,
+  "mechanically_retained": 40,
+  "rejected_before_review": {
+    "copy_or_empty": 3,
+    "contact_or_changed_placeholders": 7,
+    "split_overlap_or_duplicate": 0
+  },
+  "reviewed_and_retained": 15,
+  "reviewed_spam": 5,
+  "review": "Single assistant review before computing classifier outputs. Retain meaningful paraphrases with the same core intent, material facts, action and placeholders. Reject inferred terms, lost conditions and surface-only edits.",
+  "models": {
+    "word_lr": {
+      "redacted_original": {
+        "n": 15,
+        "positives": 5,
+        "threshold": 0.48673411255370075,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "brier": 0.00015616588994139802,
+        "nll": 0.0046842535479858045,
+        "ece_10": 0.004603761611512073,
+        "reliability": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 10,
+            "avg_score": 0.006710523478181252,
+            "positive_rate": 0.0
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 5,
+            "avg_score": 0.9996097621218263,
+            "positive_rate": 1.0
+          }
+        ],
+        "f1_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "rewrite": {
+        "n": 15,
+        "positives": 5,
+        "threshold": 0.48673411255370075,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "brier": 0.0013092970830443271,
+        "nll": 0.016855169638269052,
+        "ece_10": 0.016152157408811804,
+        "reliability": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 9,
+            "avg_score": 0.0121965259109492,
+            "positive_rate": 0.0
+          },
+          {
+            "low": 0.1,
+            "high": 0.2,
+            "n": 1,
+            "avg_score": 0.11660456660877287,
+            "positive_rate": 0.0
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 5,
+            "avg_score": 0.9968181877350277,
+            "positive_rate": 1.0
+          }
+        ],
+        "f1_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "f1_drop_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "word_char_handmade": {
+      "redacted_original": {
+        "n": 15,
+        "positives": 5,
+        "threshold": 0.47070574041711993,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "brier": 7.177800811670812e-07,
+        "nll": 0.00040685029783924344,
+        "ece_10": 0.000406490847347825,
+        "reliability": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 10,
+            "avg_score": 0.0005297316139925062,
+            "positive_rate": 0.0
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 5,
+            "avg_score": 0.9998399906859415,
+            "positive_rate": 1.0
+          }
+        ],
+        "f1_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "rewrite": {
+        "n": 15,
+        "positives": 5,
+        "threshold": 0.47070574041711993,
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auroc": 1.0,
+        "average_precision": 1.0,
+        "brier": 2.2395985419202873e-05,
+        "nll": 0.002085533316985212,
+        "ece_10": 0.0020742421675050858,
+        "reliability": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "n": 10,
+            "avg_score": 0.0016726661008802629,
+            "positive_rate": 0.0
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "n": 5,
+            "avg_score": 0.9971226056992453,
+            "positive_rate": 1.0
+          }
+        ],
+        "f1_ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "f1_drop_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

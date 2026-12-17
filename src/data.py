@@ -9,10 +9,17 @@ def load_uci_sms(path="data/raw/SMSSpamCollection"):
     return df
 
 
-def load_super_sms(path):
-    # TODO: Super SMS dataset [14] (67k messages) - main dataset for the spam model.
-    # Need to download it from the authors release and check the column names.
-    raise NotImplementedError("Super SMS loader not done yet")
+def load_super_sms(path, text_column="text", label_column="label", encoding="utf-8"):
+    """Read an acquired Super SMS CSV with explicit text and binary labels."""
+    frame = pd.read_csv(path, usecols=[text_column, label_column], encoding=encoding)
+    frame = frame.rename(columns={text_column: "text", label_column: "label"})
+    frame = frame.dropna(subset=["text", "label"])
+    labels = frame["label"].astype("string").str.strip().str.lower()
+    label_map = {"ham": 0, "spam": 1, "0": 0, "1": 1, "0.0": 0, "1.0": 1}
+    mapped = labels.map(label_map)
+    if mapped.isna().any():
+        raise ValueError("Super SMS labels must be ham/spam or 0/1")
+    return frame.assign(label=mapped.astype(int))
 
 
 def clean_and_split(df, seed=42):

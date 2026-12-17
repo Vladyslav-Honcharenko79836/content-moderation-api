@@ -1,0 +1,26 @@
+{
+  "image_id": "sha256:66e6628258678131032da9e13d0133a71c0f918dc15c93277a966ee36310a77e",
+  "image_size_bytes": 569373856,
+  "runtime_uid": 999,
+  "health": {
+    "components": {
+      "spam": true,
+      "toxicity": "linear",
+      "multilingual": true,
+      "image": "zero_shot",
+      "ocr": "tesseract"
+    },
+    "auth_required": true,
+    "demo_policies": []
+  },
+  "unauthenticated_status": 401,
+  "text_action": "block",
+  "text_explanation": "linear_shap",
+  "image_action": "review",
+  "bilingual_ocr_exact_match": true,
+  "image_coordinate_size": [
+    850,
+    240
+  ],
+  "privacy_preserving_audit_log_verified": true
+}

@@ -1,0 +1,7 @@
+*
+!requirements-runtime.txt
+!src/
+!src/**
+!configs/
+!configs/**
+src/**/__pycache__/

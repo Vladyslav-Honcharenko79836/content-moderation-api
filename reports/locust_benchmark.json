@@ -1,0 +1,16 @@
+{
+  "tool": "Locust 2.48.0",
+  "profile": "Super SMS, Jigsaw and TextDetox CPU",
+  "workload": {
+    "users": 2,
+    "spawn_rate_per_second": 2,
+    "configured_run_seconds": 8,
+    "request": "POST /v1/moderate/text",
+    "explain": false
+  },
+  "successful_requests": 147,
+  "failures": 0,
+  "requests_per_second": 21.04432477419841,
+  "p50_ms": 83.0,
+  "p95_ms": 130.0
+}

@@ -1,0 +1,547 @@
+{
+  "scope": "training partitions only",
+  "jigsaw": {
+    "train_rows": 143295,
+    "partition_audit": {
+      "split": {
+        "size": {
+          "train": 143295,
+          "validation": 7961,
+          "calibration": 7961,
+          "test": 63925
+        },
+        "canonical_overlap": {
+          "train:validation": 0,
+          "train:calibration": 0,
+          "train:test": 0,
+          "validation:calibration": 0,
+          "validation:test": 0,
+          "calibration:test": 0
+        }
+      },
+      "training_cleanup": {
+        "rows_removed": 320,
+        "conflicting_keys_removed": 42
+      },
+      "test_cleanup": {
+        "rows_removed": 53,
+        "conflicting_keys_removed": 1
+      },
+      "official_test_overlap_filtered": 34
+    },
+    "tokenizer_sha256": "f4a4d5bf7301717e261fafbe26e1eb967f6ba4cb3ae0ab7a29f4642ec229f386",
+    "labels": [
+      "toxic",
+      "severe_toxic",
+      "obscene",
+      "threat",
+      "insult",
+      "identity_hate"
+    ],
+    "cooccurrence_counts": [
+      [
+        13688,
+        1425,
+        7091,
+        397,
+        6575,
+        1165
+      ],
+      [
+        1425,
+        1425,
+        1358,
+        95,
+        1231,
+        279
+      ],
+      [
+        7091,
+        1358,
+        7564,
+        269,
+        5493,
+        919
+      ],
+      [
+        397,
+        95,
+        269,
+        422,
+        274,
+        90
+      ],
+      [
+        6575,
+        1231,
+        5493,
+        274,
+        7049,
+        1041
+      ],
+      [
+        1165,
+        279,
+        919,
+        90,
+        1041,
+        1255
+      ]
+    ],
+    "wordpiece_distribution": {
+      "p50": 54.0,
+      "p90": 216.0,
+      "p95": 326.0,
+      "p99": 849.0599999999977
+    },
+    "over_256_tokens": 10721,
+    "over_256_fraction": 0.07481768379915558,
+    "log_token_bins": {
+      "0\u201316": 16262,
+      "17\u201332": 27426,
+      "33\u201364": 37616,
+      "65\u2013128": 32750,
+      "129\u2013256": 18520,
+      "257\u2013512": 7299,
+      "513 or more": 3422
+    },
+    "per_label": {
+      "no_positive_label": {
+        "rows": 128775,
+        "characters_raw": {
+          "p50": 217.0,
+          "p90": 916.0,
+          "p95": 1385.0,
+          "p99": 3427.2599999999948
+        },
+        "wordpieces_with_special_tokens": {
+          "p50": 56.0,
+          "p90": 221.0,
+          "p95": 331.0,
+          "p99": 826.2599999999948
+        },
+        "over_256_tokens": 9920,
+        "most_common_doc_ngrams": [
+          {
+            "ngram": "the",
+            "documents": 89559
+          },
+          {
+            "ngram": "to",
+            "documents": 78890
+          },
+          {
+            "ngram": "and",
+            "documents": 66179
+          },
+          {
+            "ngram": "of",
+            "documents": 63823
+          },
+          {
+            "ngram": "is",
+            "documents": 60454
+          },
+          {
+            "ngram": "you",
+            "documents": 58770
+          },
+          {
+            "ngram": "it",
+            "documents": 57612
+          },
+          {
+            "ngram": "that",
+            "documents": 55652
+          },
+          {
+            "ngram": "in",
+            "documents": 52512
+          },
+          {
+            "ngram": "for",
+            "documents": 46932
+          }
+        ]
+      },
+      "toxic": {
+        "rows": 13688,
+        "characters_raw": {
+          "p50": 123.0,
+          "p90": 581.0,
+          "p95": 990.6499999999996,
+          "p99": 4454.68999999999
+        },
+        "wordpieces_with_special_tokens": {
+          "p50": 39.0,
+          "p90": 158.3000000000011,
+          "p95": 267.0,
+          "p99": 1319.7799999999952
+        },
+        "over_256_tokens": 722,
+        "most_common_doc_ngrams": [
+          {
+            "ngram": "you",
+            "documents": 8566
+          },
+          {
+            "ngram": "the",
+            "documents": 5996
+          },
+          {
+            "ngram": "and",
+            "documents": 5658
+          },
+          {
+            "ngram": "to",
+            "documents": 5502
+          },
+          {
+            "ngram": "is",
+            "documents": 4512
+          },
+          {
+            "ngram": "of",
+            "documents": 4489
+          },
+          {
+            "ngram": "it",
+            "documents": 3747
+          },
+          {
+            "ngram": "that",
+            "documents": 3680
+          },
+          {
+            "ngram": "are",
+            "documents": 3658
+          },
+          {
+            "ngram": "your",
+            "documents": 3627
+          }
+        ]
+      },
+      "severe_toxic": {
+        "rows": 1425,
+        "characters_raw": {
+          "p50": 94.0,
+          "p90": 893.4000000000033,
+          "p95": 3688.199999999996,
+          "p99": 5000.0
+        },
+        "wordpieces_with_special_tokens": {
+          "p50": 34.0,
+          "p90": 270.40000000000055,
+          "p95": 1335.1999999999985,
+          "p99": 2469.3599999999997
+        },
+        "over_256_tokens": 145,
+        "most_common_doc_ngrams": [
+          {
+            "ngram": "you",
+            "documents": 947
+          },
+          {
+            "ngram": "fuck",
+            "documents": 628
+          },
+          {
+            "ngram": "and",
+            "documents": 438
+          },
+          {
+            "ngram": "fucking",
+            "documents": 383
+          },
+          {
+            "ngram": "the",
+            "documents": 382
+          },
+          {
+            "ngram": "to",
+            "documents": 347
+          },
+          {
+            "ngram": "your",
+            "documents": 347
+          },
+          {
+            "ngram": "of",
+            "documents": 332
+          },
+          {
+            "ngram": "my",
+            "documents": 298
+          },
+          {
+            "ngram": "fuck you",
+            "documents": 266
+          }
+        ]
+      },
+      "obscene": {
+        "rows": 7564,
+        "characters_raw": {
+          "p50": 111.0,
+          "p90": 543.0,
+          "p95": 965.0999999999967,
+          "p99": 4627.5099999999975
+        },
+        "wordpieces_with_special_tokens": {
+          "p50": 36.0,
+          "p90": 153.0,
+          "p95": 270.84999999999945,
+          "p99": 1562.4799999999996
+        },
+        "over_256_tokens": 394,
+        "most_common_doc_ngrams": [
+          {
+            "ngram": "you",
+            "documents": 4783
+          },
+          {
+            "ngram": "the",
+            "documents": 3075
+          },
+          {
+            "ngram": "and",
+            "documents": 2893
+          },
+          {
+            "ngram": "to",
+            "documents": 2702
+          },
+          {
+            "ngram": "of",
+            "documents": 2273
+          },
+          {
+            "ngram": "is",
+            "documents": 2193
+          },
+          {
+            "ngram": "fuck",
+            "documents": 2135
+          },
+          {
+            "ngram": "your",
+            "documents": 1916
+          },
+          {
+            "ngram": "it",
+            "documents": 1906
+          },
+          {
+            "ngram": "that",
+            "documents": 1764
+          }
+        ]
+      },
+      "threat": {
+        "rows": 422,
+        "characters_raw": {
+          "p50": 121.0,
+          "p90": 498.7000000000001,
+          "p95": 827.4499999999998,
+          "p99": 4708.430000000005
+        },
+        "wordpieces_with_special_tokens": {
+          "p50": 39.0,
+          "p90": 142.90000000000003,
+          "p95": 230.84999999999997,
+          "p99": 2057.5400000000045
+        },
+        "over_256_tokens": 20,
+        "most_common_doc_ngrams": [
+          {
+            "ngram": "you",
+            "documents": 319
+          },
+          {
+            "ngram": "and",
+            "documents": 224
+          },
+          {
+            "ngram": "to",
+            "documents": 194
+          },
+          {
+            "ngram": "your",
+            "documents": 163
+          },
+          {
+            "ngram": "the",
+            "documents": 150
+          },
+          {
+            "ngram": "will",
+            "documents": 136
+          },
+          {
+            "ngram": "of",
+            "documents": 118
+          },
+          {
+            "ngram": "in",
+            "documents": 104
+          },
+          {
+            "ngram": "kill",
+            "documents": 103
+          },
+          {
+            "ngram": "die",
+            "documents": 102
+          }
+        ]
+      },
+      "insult": {
+        "rows": 7049,
+        "characters_raw": {
+          "p50": 113.0,
+          "p90": 520.1999999999998,
+          "p95": 845.5999999999995,
+          "p99": 4664.799999999993
+        },
+        "wordpieces_with_special_tokens": {
+          "p50": 36.0,
+          "p90": 146.0,
+          "p95": 236.59999999999945,
+          "p99": 1602.799999999993
+        },
+        "over_256_tokens": 320,
+        "most_common_doc_ngrams": [
+          {
+            "ngram": "you",
+            "documents": 4816
+          },
+          {
+            "ngram": "the",
+            "documents": 2793
+          },
+          {
+            "ngram": "and",
+            "documents": 2755
+          },
+          {
+            "ngram": "to",
+            "documents": 2550
+          },
+          {
+            "ngram": "of",
+            "documents": 2130
+          },
+          {
+            "ngram": "is",
+            "documents": 2051
+          },
+          {
+            "ngram": "are",
+            "documents": 1924
+          },
+          {
+            "ngram": "your",
+            "documents": 1921
+          },
+          {
+            "ngram": "it",
+            "documents": 1667
+          },
+          {
+            "ngram": "fuck",
+            "documents": 1653
+          }
+        ]
+      },
+      "identity_hate": {
+        "rows": 1255,
+        "characters_raw": {
+          "p50": 114.0,
+          "p90": 602.6000000000001,
+          "p95": 1022.7999999999997,
+          "p99": 4969.0
+        },
+        "wordpieces_with_special_tokens": {
+          "p50": 37.0,
+          "p90": 166.60000000000014,
+          "p95": 278.29999999999995,
+          "p99": 2175.3200000000033
+        },
+        "over_256_tokens": 74,
+        "most_common_doc_ngrams": [
+          {
+            "ngram": "you",
+            "documents": 734
+          },
+          {
+            "ngram": "the",
+            "documents": 496
+          },
+          {
+            "ngram": "and",
+            "documents": 480
+          },
+          {
+            "ngram": "to",
+            "documents": 431
+          },
+          {
+            "ngram": "is",
+            "documents": 402
+          },
+          {
+            "ngram": "are",
+            "documents": 363
+          },
+          {
+            "ngram": "of",
+            "documents": 341
+          },
+          {
+            "ngram": "your",
+            "documents": 297
+          },
+          {
+            "ngram": "fuck",
+            "documents": 275
+          },
+          {
+            "ngram": "that",
+            "documents": 275
+          }
+        ]
+      }
+    }
+  },
+  "super_sms": {
+    "dataset_sha256": "5ab98d7d0a619cf84a8af1a2f0c03e7da5e1d5aa9d30d6e9e343461c047488d9",
+    "train_rows": 53093,
+    "per_label": {
+      "ham": {
+        "rows": 32645,
+        "characters": {
+          "p50": 50.0,
+          "p90": 130.0,
+          "p95": 158.0,
+          "p99": 278.0
+        },
+        "share_url": 0.0019604839944861387,
+        "share_phone_pattern": 0.0007351814979323021,
+        "share_with_a_digit": 0.14461632715576658
+      },
+      "spam": {
+        "rows": 20448,
+        "characters": {
+          "p50": 136.0,
+          "p90": 192.0,
+          "p95": 248.0,
+          "p99": 365.0
+        },
+        "share_url": 0.25586854460093894,
+        "share_phone_pattern": 0.0497848200312989,
+        "share_with_a_digit": 0.3398865414710485
+      }
+    }
+  }
+}

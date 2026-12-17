@@ -1,16 +1,11 @@
-numpy
-pandas
-scikit-learn>=1.4
-matplotlib
-seaborn
-joblib
-jupyter
-pytest
-# later:
-# optuna
-# torch
-# transformers
-# open_clip_torch
-# easyocr
-# fastapi
-# uvicorn
+-r requirements-runtime.txt
+pandas==2.3.3
+pyarrow==20.0.0
+matplotlib==3.11.2
+iterative-stratification==0.1.9
+optuna==5.1.0
+httpx==0.29.0
+pytest==9.2.0
+locust==2.48.0
+seaborn==0.13.2
+jupyter==1.1.1
