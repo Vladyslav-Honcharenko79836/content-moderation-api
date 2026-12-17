@@ -1,0 +1,54 @@
+{
+  "components": {
+    "spam": true,
+    "toxicity": "linear",
+    "multilingual": true,
+    "image": "zero_shot",
+    "ocr": "easyocr"
+  },
+  "machine": "x86_64",
+  "python": "3.12.14",
+  "host": "Cloud Linux CPU, loopback HTTP, one Uvicorn worker",
+  "text_sequential": {
+    "requests": 120,
+    "workers": 1,
+    "successful": 120,
+    "status_counts": {
+      "200": 120
+    },
+    "latency_ms": {
+      "p50": 43.00042549994032,
+      "p95": 52.82995965005739,
+      "p99": 113.4251348900648
+    },
+    "successful_requests_per_second": 21.828445207831937
+  },
+  "text_concurrency_2": {
+    "requests": 120,
+    "workers": 2,
+    "successful": 120,
+    "status_counts": {
+      "200": 120
+    },
+    "latency_ms": {
+      "p50": 52.122345000043424,
+      "p95": 80.24491715000295,
+      "p99": 121.04827805011162
+    },
+    "successful_requests_per_second": 35.46635241445111
+  },
+  "image_sequential": {
+    "requests": 10,
+    "workers": 1,
+    "successful": 10,
+    "status_counts": {
+      "200": 10
+    },
+    "latency_ms": {
+      "p50": 1924.5574789999864,
+      "p95": 2062.3161405000246,
+      "p99": 2135.5920993000655
+    },
+    "successful_requests_per_second": 0.5262306858407844
+  }
+}

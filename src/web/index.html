@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content Moderation API</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="/">Content Moderation API</a>
+      <a class="docs" href="/docs">API reference</a>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="heading">
+      <h1>Moderation dashboard</h1>
+      <p>Check text or an image and inspect the decision, scores, and evidence.</p>
+    </div>
+    <div class="layout">
+      <section class="panel input-panel" aria-labelledby="input-title">
+        <h2 id="input-title">Content</h2>
+        <div class="tabs" role="group" aria-label="Content type">
+          <button type="button" class="mode selected" data-mode="text" aria-pressed="true">Text</button>
+          <button type="button" class="mode" data-mode="image" aria-pressed="false">Image</button>
+        </div>
+        <form id="form">
+          <div id="text-fields">
+            <label for="text">Message</label>
+            <textarea id="text" maxlength="4096" rows="7" placeholder="Enter a comment or message"></textarea>
+            <div class="text-meta"><span id="count">0 / 4096</span><button type="button" id="example">Use an example</button></div>
+          </div>
+          <div id="image-fields" hidden>
+            <label for="file">Upload an image</label>
+            <input id="file" type="file" accept="image/png,image/jpeg,image/webp">
+            <p class="hint">JPEG, PNG or WebP, up to 10 MiB.</p>
+            <img id="preview" alt="Selected image preview" hidden>
+          </div>
+          <div class="settings">
+            <div id="policy-field">
+              <label for="policy">Policy</label>
+              <select id="policy"><option value="default">Default</option></select>
+            </div>
+            <div id="key-field" hidden>
+              <label for="key">API key</label>
+              <input id="key" type="password" autocomplete="off">
+            </div>
+            <label class="checkbox"><input type="checkbox" id="explain" checked> Include explanations</label>
+          </div>
+          <button type="submit" class="primary" id="submit">Moderate text</button>
+          <div id="error" role="alert"></div>
+        </form>
+      </section>
+      <section class="panel result-panel" aria-labelledby="result-title">
+        <div class="result-title"><h2 id="result-title">Result</h2><span id="latency"></span></div>
+        <p id="empty">Run a check to see the moderation result here.</p>
+        <div id="result" aria-live="polite"></div>
+      </section>
+    </div>
+    <p id="health" class="health" aria-live="polite"></p>
+  </main>
+</body>
+</html>

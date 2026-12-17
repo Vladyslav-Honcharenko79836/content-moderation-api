@@ -1,0 +1,16 @@
+{
+  "default": {
+    "enabled": ["toxicity", "severe_toxicity", "insult_harassment", "hate", "threat_violence", "profanity", "sexual", "self_harm", "illegal", "spam_scam"],
+    "rate_per_minute": 60
+  },
+  "community": {
+    "enabled": ["severe_toxicity", "hate", "threat_violence", "sexual", "self_harm", "illegal", "spam_scam"],
+    "thresholds": {"spam_scam": 0.85},
+    "rate_per_minute": 90
+  },
+  "strict": {
+    "enabled": ["toxicity", "severe_toxicity", "insult_harassment", "hate", "threat_violence", "profanity", "sexual", "self_harm", "illegal", "spam_scam", "sensitive_topic"],
+    "thresholds": {"spam_scam": 0.5, "hate": 0.4, "threat_violence": 0.4},
+    "rate_per_minute": 60
+  }
+}

@@ -8,6 +8,8 @@ Baselines from Table 10:
   - word-only TF-IDF + LR (no char n-grams, no de-obfuscation)
 """
 
+import numpy as np
+
 from sklearn.pipeline import Pipeline, FeatureUnion
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.feature_selection import SelectKBest, chi2
@@ -43,6 +45,22 @@ def build_spam_model(C=1.0, k=20000, word_ngrams=(1, 2), char_ngrams=(2, 5), min
         ("features", features),
         ("clf", LogisticRegression(C=C, solver="liblinear", max_iter=1000)),
     ])
+
+
+def freeze_spam_selection(model):
+    """Reuse the fitted chi-square feature order for inference."""
+    selector = model.get_params()["features__text__chi2"]
+    indices = selector.get_support(indices=True)
+
+    def select_columns(features):
+        return features[:, indices]
+
+    def selected_names(_transformer, names):
+        return np.asarray(names)[indices]
+
+    model.set_params(
+        features__text__chi2=FunctionTransformer(select_columns, feature_names_out=selected_names)
+    )
 
 
 def build_nb_baseline():

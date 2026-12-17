@@ -1,0 +1,218 @@
+{
+  "conditions": "Same Cloud CPU, artifacts, policy and Uvicorn settings, loopback HTTP",
+  "explanation_parity_cases": 8,
+  "rounds": {
+    "baseline": {
+      "1": [
+        {
+          "requests": 90,
+          "workers": 1,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 42.1264390001852,
+            "p95": 55.06923115021891,
+            "p99": 84.86604269979121
+          },
+          "successful_requests_per_second": 22.259446381125215
+        },
+        {
+          "requests": 90,
+          "workers": 1,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 42.730866499823605,
+            "p95": 63.062349850042644,
+            "p99": 93.91640316005578
+          },
+          "successful_requests_per_second": 21.867999682001766
+        },
+        {
+          "requests": 90,
+          "workers": 1,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 44.86250099989775,
+            "p95": 75.06492935019651,
+            "p99": 125.02817339012834
+          },
+          "successful_requests_per_second": 20.028586088796626
+        }
+      ],
+      "2": [
+        {
+          "requests": 90,
+          "workers": 2,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 46.91658499996265,
+            "p95": 78.5597224999492,
+            "p99": 115.0259561800385
+          },
+          "successful_requests_per_second": 38.16977224585316
+        },
+        {
+          "requests": 90,
+          "workers": 2,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 50.24945550007942,
+            "p95": 61.62151060018459,
+            "p99": 70.4680709698232
+          },
+          "successful_requests_per_second": 39.58788720864078
+        },
+        {
+          "requests": 90,
+          "workers": 2,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 45.40321800004676,
+            "p95": 70.68809035017694,
+            "p99": 86.99685215004138
+          },
+          "successful_requests_per_second": 40.71994625897749
+        }
+      ]
+    },
+    "candidate": {
+      "1": [
+        {
+          "requests": 90,
+          "workers": 1,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 7.654812499822583,
+            "p95": 11.177633950205744,
+            "p99": 16.722213000275566
+          },
+          "successful_requests_per_second": 118.40057416177717
+        },
+        {
+          "requests": 90,
+          "workers": 1,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 7.667184499950963,
+            "p95": 9.876864950024355,
+            "p99": 10.338437660302588
+          },
+          "successful_requests_per_second": 125.8888779378151
+        },
+        {
+          "requests": 90,
+          "workers": 1,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 7.563822999827607,
+            "p95": 11.289169099836727,
+            "p99": 13.067926590074418
+          },
+          "successful_requests_per_second": 122.21661521055732
+        }
+      ],
+      "2": [
+        {
+          "requests": 90,
+          "workers": 2,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 16.278930999988006,
+            "p95": 22.80562340001779,
+            "p99": 65.55923388004885
+          },
+          "successful_requests_per_second": 113.30292314768069
+        },
+        {
+          "requests": 90,
+          "workers": 2,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 17.16698599989286,
+            "p95": 23.4665562000373,
+            "p99": 76.03080548997696
+          },
+          "successful_requests_per_second": 109.29132328037218
+        },
+        {
+          "requests": 90,
+          "workers": 2,
+          "successful": 90,
+          "status_counts": {
+            "200": 90
+          },
+          "latency_ms": {
+            "p50": 17.25657399992997,
+            "p95": 22.122048299934246,
+            "p99": 23.922646160071963
+          },
+          "successful_requests_per_second": 115.04020786276877
+        }
+      ]
+    }
+  },
+  "median_round_metrics": {
+    "baseline": {
+      "1": {
+        "p95_ms": 63.062349850042644,
+        "p50_ms": 42.730866499823605,
+        "requests_per_second": 21.867999682001766
+      },
+      "2": {
+        "p95_ms": 70.68809035017694,
+        "p50_ms": 46.91658499996265,
+        "requests_per_second": 39.58788720864078
+      }
+    },
+    "candidate": {
+      "1": {
+        "p95_ms": 11.177633950205744,
+        "p50_ms": 7.654812499822583,
+        "requests_per_second": 122.21661521055732
+      },
+      "2": {
+        "p95_ms": 22.80562340001779,
+        "p50_ms": 17.16698599989286,
+        "requests_per_second": 113.30292314768069
+      }
+    }
+  },
+  "held_out_logit_parity": {
+    "dataset_sha256": "5ab98d7d0a619cf84a8af1a2f0c03e7da5e1d5aa9d30d6e9e343461c047488d9",
+    "artifact_sha256": "fd600d5362762e031c8e244616252b96db4329eb13fbf365838335d44acd7109",
+    "identical_clean_logits": 6638,
+    "identical_obfuscated_logits": 6638
+  }
+}

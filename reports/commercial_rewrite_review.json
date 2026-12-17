@@ -1,0 +1,21 @@
+{
+  "method": "Single assistant review before computing classifier outputs. Retain meaningful paraphrases with the same core intent, material facts, action and placeholders. Reject inferred terms, lost conditions and surface-only edits.",
+  "mechanically_retained_reviewed": 40,
+  "retained_ids": [
+    "59ec8a5949c97395",
+    "aadc00708719de52",
+    "ab8b28812e132b48",
+    "f4c4e20bb45c5b30",
+    "cc73e049c288b1af",
+    "94ea74bc06aa69a6",
+    "7380101abadb1ce2",
+    "a0f9436757dd86be",
+    "bd1e8ba005a57067",
+    "0d4ac8dbc107cb35",
+    "2ba7ef79e1eb37eb",
+    "a904e8ef6f683d33",
+    "23cdc4e3499aac85",
+    "f75b834e36dd7485",
+    "ef493ff009ba37b1"
+  ]
+}
